@@ -1,7 +1,6 @@
 {
   "name": "odontogram-chart-react",
   "version": "0.0.1",
-  "private": true,
   "description": "A Geometric Odontogram",
   "keywords": [
     "react",
@@ -9,7 +8,7 @@
     "chart",
     "odontogram"
   ],
-  "license": "ISC",
+  "license": "MIT",
   "author": "OMCSB",
   "type": "module",
   "main": "eslint.config.js",
