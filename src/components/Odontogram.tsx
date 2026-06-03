@@ -5,7 +5,7 @@ import { Tooth } from "./Tooth";
 import { ProcedureModal } from "./ProcedureModal";
 import type { FaceId, Procedure, ToothFaceTarget } from "../types";
 
-export const Odontogram = ({ externalProcedures }: { externalProcedures: Procedure[] }) => {
+export  const Odontogram = ({ externalProcedures }: { externalProcedures: Procedure[] }) => {
   const { procedures, addProcedure, removeProcedure } =
     useProcedureStorage(externalProcedures || []);
   const [modalTarget, setModalTarget] = useState<ToothFaceTarget | null>(null);

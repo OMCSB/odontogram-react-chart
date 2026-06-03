@@ -1,6 +1,6 @@
 {
   "name": "odontogram-chart-react",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "A Geometric Odontogram",
   "keywords": [
     "react",
@@ -11,14 +11,26 @@
   "license": "MIT",
   "author": "OMCSB",
   "type": "module",
-  "main": "eslint.config.js",
+  "main": "./dist/index.cjs.js",
+  "module": "./dist/index.es.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.es.js",
+      "require": "./dist/index.cjs.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
-  "dependencies": {
+  "peerDependencies": {
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },
